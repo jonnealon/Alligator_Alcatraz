@@ -1,0 +1,17 @@
+[
+  {
+    "timestamp": "2026-12-01T12:03:53.325306",
+    "icao24": "ab967b",
+    "callsign": "DAL976",
+    "latitude": 25.8627,
+    "longitude": -80.6195,
+    "altitude_m": 4922.52,
+    "altitude_ft": 16150,
+    "velocity_ms": 193.88,
+    "heading": 232.01,
+    "on_ground": false,
+    "status": "CRUISING",
+    "alerts": [],
+    "is_alert": false
+  }
+]
