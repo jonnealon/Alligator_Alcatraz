@@ -1,0 +1,19 @@
+[
+  {
+    "timestamp": "2026-12-03T13:44:24.319414",
+    "icao24": "a3cdc8",
+    "callsign": "N344SP",
+    "latitude": 25.8598,
+    "longitude": -80.6252,
+    "altitude_m": 243.84,
+    "altitude_ft": 800,
+    "velocity_ms": 33.91,
+    "heading": 22.29,
+    "on_ground": false,
+    "status": "LOW_ALTITUDE",
+    "alerts": [
+      "LOW_ALTITUDE"
+    ],
+    "is_alert": true
+  }
+]
