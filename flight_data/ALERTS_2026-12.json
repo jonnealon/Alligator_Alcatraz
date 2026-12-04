@@ -15,5 +15,22 @@
       "LOW_ALTITUDE"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-04T17:22:04.790051",
+    "icao24": "a59b9b",
+    "callsign": "N460WM",
+    "latitude": 25.8934,
+    "longitude": -80.8464,
+    "altitude_m": 106.68,
+    "altitude_ft": 350,
+    "velocity_ms": 64.79,
+    "heading": 10.06,
+    "on_ground": false,
+    "status": "LOW_ALTITUDE",
+    "alerts": [
+      "LOW_ALTITUDE"
+    ],
+    "is_alert": true
   }
 ]
