@@ -137,5 +137,50 @@
       "LOW_ALTITUDE"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-05T00:05:32.891278",
+    "icao24": "ac468d",
+    "callsign": "AAL1201",
+    "latitude": 25.7747,
+    "longitude": -80.6768,
+    "altitude_m": 1592.58,
+    "altitude_ft": 5225,
+    "velocity_ms": 113.58,
+    "heading": 111.8,
+    "on_ground": false,
+    "status": "CRUISING",
+    "alerts": [],
+    "is_alert": false
+  },
+  {
+    "timestamp": "2026-12-05T00:05:32.891317",
+    "icao24": "a51e24",
+    "callsign": "GTI8422",
+    "latitude": 25.94,
+    "longitude": -81.0984,
+    "altitude_m": 3192.78,
+    "altitude_ft": 10475,
+    "velocity_ms": 158.3,
+    "heading": 115.82,
+    "on_ground": false,
+    "status": "CRUISING",
+    "alerts": [],
+    "is_alert": false
+  },
+  {
+    "timestamp": "2026-12-05T00:05:32.891327",
+    "icao24": "ad5ff9",
+    "callsign": "CSQ212",
+    "latitude": 25.7942,
+    "longitude": -80.6353,
+    "altitude_m": 845.82,
+    "altitude_ft": 2775,
+    "velocity_ms": 109.58,
+    "heading": 89.73,
+    "on_ground": false,
+    "status": "CRUISING",
+    "alerts": [],
+    "is_alert": false
   }
 ]
