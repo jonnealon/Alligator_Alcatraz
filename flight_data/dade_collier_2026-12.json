@@ -458,5 +458,22 @@
       "AFTER_HOURS"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-08T03:44:04.445396",
+    "icao24": "0d112e",
+    "callsign": "AMX428",
+    "latitude": 25.7716,
+    "longitude": -80.6451,
+    "altitude_m": 1493.52,
+    "altitude_ft": 4900,
+    "velocity_ms": 118.97,
+    "heading": 87.27,
+    "on_ground": false,
+    "status": "CRUISING",
+    "alerts": [
+      "AFTER_HOURS"
+    ],
+    "is_alert": true
   }
 ]
