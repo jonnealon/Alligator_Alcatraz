@@ -768,5 +768,35 @@
       "AFTER_HOURS"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-10T20:44:41.796500",
+    "icao24": "aa914f",
+    "callsign": "BPX262",
+    "latitude": 25.8783,
+    "longitude": -80.6459,
+    "altitude_m": 876.3,
+    "altitude_ft": 2875,
+    "velocity_ms": 46.22,
+    "heading": 196.82,
+    "on_ground": false,
+    "status": "CRUISING",
+    "alerts": [],
+    "is_alert": false
+  },
+  {
+    "timestamp": "2026-12-10T20:44:41.796545",
+    "icao24": "a9d4b5",
+    "callsign": "RPA3507",
+    "latitude": 25.8029,
+    "longitude": -80.9797,
+    "altitude_m": 7650.48,
+    "altitude_ft": 25100,
+    "velocity_ms": 223.95,
+    "heading": 2.24,
+    "on_ground": false,
+    "status": "CRUISING",
+    "alerts": [],
+    "is_alert": false
   }
 ]
