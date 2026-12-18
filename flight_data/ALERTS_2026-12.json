@@ -253,5 +253,22 @@
       "AFTER_HOURS"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-18T18:19:27.986820",
+    "icao24": "ad8cab",
+    "callsign": "N972SH",
+    "latitude": 25.9238,
+    "longitude": -80.6958,
+    "altitude_m": 487.68,
+    "altitude_ft": 1600,
+    "velocity_ms": 121.52,
+    "heading": 95.83,
+    "on_ground": false,
+    "status": "LOW_ALTITUDE",
+    "alerts": [
+      "LOW_ALTITUDE"
+    ],
+    "is_alert": true
   }
 ]
