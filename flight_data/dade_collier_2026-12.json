@@ -1517,5 +1517,20 @@
       "AFTER_HOURS"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-19T13:58:58.151449",
+    "icao24": "a8a748",
+    "callsign": "FFT2676",
+    "latitude": 25.86,
+    "longitude": -80.643,
+    "altitude_m": 3832.86,
+    "altitude_ft": 12575,
+    "velocity_ms": 168.06,
+    "heading": 86.31,
+    "on_ground": false,
+    "status": "CRUISING",
+    "alerts": [],
+    "is_alert": false
   }
 ]
