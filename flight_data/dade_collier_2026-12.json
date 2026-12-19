@@ -1500,5 +1500,22 @@
     "status": "CRUISING",
     "alerts": [],
     "is_alert": false
+  },
+  {
+    "timestamp": "2026-12-19T07:41:00.019936",
+    "icao24": "a00b2d",
+    "callsign": "ABX3105",
+    "latitude": 25.8841,
+    "longitude": -80.8832,
+    "altitude_m": 1912.62,
+    "altitude_ft": 6275,
+    "velocity_ms": 147.52,
+    "heading": 110.84,
+    "on_ground": false,
+    "status": "CRUISING",
+    "alerts": [
+      "AFTER_HOURS"
+    ],
+    "is_alert": true
   }
 ]
