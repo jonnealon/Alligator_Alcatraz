@@ -1853,5 +1853,35 @@
     "status": "CRUISING",
     "alerts": [],
     "is_alert": false
+  },
+  {
+    "timestamp": "2026-12-21T23:45:36.148251",
+    "icao24": "a49951",
+    "callsign": "AJT8110",
+    "latitude": 25.7703,
+    "longitude": -80.6627,
+    "altitude_m": 1493.52,
+    "altitude_ft": 4900,
+    "velocity_ms": 135.53,
+    "heading": 72.32,
+    "on_ground": false,
+    "status": "CRUISING",
+    "alerts": [],
+    "is_alert": false
+  },
+  {
+    "timestamp": "2026-12-21T23:45:36.148288",
+    "icao24": "abd6c7",
+    "callsign": "MTN7509",
+    "latitude": 25.7827,
+    "longitude": -80.871,
+    "altitude_m": 883.92,
+    "altitude_ft": 2900,
+    "velocity_ms": 77.97,
+    "heading": 20.47,
+    "on_ground": false,
+    "status": "CRUISING",
+    "alerts": [],
+    "is_alert": false
   }
 ]
