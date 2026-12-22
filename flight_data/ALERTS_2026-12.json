@@ -338,5 +338,22 @@
       "LOW_ALTITUDE"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-22T20:30:35.322383",
+    "icao24": "a4f4d0",
+    "callsign": "WCP330",
+    "latitude": 25.7705,
+    "longitude": -80.5846,
+    "altitude_m": 304.8,
+    "altitude_ft": 1000,
+    "velocity_ms": 59.68,
+    "heading": 0.49,
+    "on_ground": false,
+    "status": "LOW_ALTITUDE",
+    "alerts": [
+      "LOW_ALTITUDE"
+    ],
+    "is_alert": true
   }
 ]
