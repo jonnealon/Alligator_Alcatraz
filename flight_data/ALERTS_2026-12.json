@@ -355,5 +355,23 @@
       "LOW_ALTITUDE"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-23T15:39:26.778644",
+    "icao24": "a6932d",
+    "callsign": "Unknown",
+    "latitude": 25.8619,
+    "longitude": -80.8826,
+    "altitude_m": 182.88,
+    "altitude_ft": 600,
+    "velocity_ms": 45.42,
+    "heading": 13.09,
+    "on_ground": false,
+    "status": "LOW_ALTITUDE",
+    "alerts": [
+      "NO_CALLSIGN",
+      "LOW_ALTITUDE"
+    ],
+    "is_alert": true
   }
 ]
