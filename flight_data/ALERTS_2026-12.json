@@ -373,5 +373,22 @@
       "LOW_ALTITUDE"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-23T21:10:50.071840",
+    "icao24": "a07ecb",
+    "callsign": "BPX255",
+    "latitude": 25.8702,
+    "longitude": -80.9022,
+    "altitude_m": 228.6,
+    "altitude_ft": 750,
+    "velocity_ms": 53.86,
+    "heading": 276.58,
+    "on_ground": false,
+    "status": "LOW_ALTITUDE",
+    "alerts": [
+      "LOW_ALTITUDE"
+    ],
+    "is_alert": true
   }
 ]
