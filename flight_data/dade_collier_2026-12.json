@@ -2177,5 +2177,35 @@
       "AFTER_HOURS"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-24T16:16:53.131192",
+    "icao24": "abc5b8",
+    "callsign": "GTI0538",
+    "latitude": 25.783,
+    "longitude": -80.6986,
+    "altitude_m": 1744.98,
+    "altitude_ft": 5725,
+    "velocity_ms": 114.77,
+    "heading": 113.23,
+    "on_ground": false,
+    "status": "CRUISING",
+    "alerts": [],
+    "is_alert": false
+  },
+  {
+    "timestamp": "2026-12-24T16:16:53.131229",
+    "icao24": "a4491d",
+    "callsign": "UAL1154",
+    "latitude": 25.8879,
+    "longitude": -81.1189,
+    "altitude_m": 10363.2,
+    "altitude_ft": 34000,
+    "velocity_ms": 215.06,
+    "heading": 223.55,
+    "on_ground": false,
+    "status": "CRUISING",
+    "alerts": [],
+    "is_alert": false
   }
 ]
