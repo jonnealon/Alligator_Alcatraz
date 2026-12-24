@@ -2207,5 +2207,20 @@
     "status": "CRUISING",
     "alerts": [],
     "is_alert": false
+  },
+  {
+    "timestamp": "2026-12-24T21:24:31.340675",
+    "icao24": "a3d3b3",
+    "callsign": "ENY3347",
+    "latitude": 25.8682,
+    "longitude": -80.8604,
+    "altitude_m": 2590.8,
+    "altitude_ft": 8500,
+    "velocity_ms": 150.01,
+    "heading": 109.43,
+    "on_ground": false,
+    "status": "CRUISING",
+    "alerts": [],
+    "is_alert": false
   }
 ]
