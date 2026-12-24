@@ -390,5 +390,22 @@
       "LOW_ALTITUDE"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-24T08:36:56.649706",
+    "icao24": "34764a",
+    "callsign": "IBE0312",
+    "latitude": 25.8957,
+    "longitude": -80.6587,
+    "altitude_m": 11277.6,
+    "altitude_ft": 37000,
+    "velocity_ms": 274.21,
+    "heading": 51.47,
+    "on_ground": false,
+    "status": "CRUISING",
+    "alerts": [
+      "AFTER_HOURS"
+    ],
+    "is_alert": true
   }
 ]
