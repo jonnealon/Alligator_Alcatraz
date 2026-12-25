@@ -2222,5 +2222,20 @@
     "status": "CRUISING",
     "alerts": [],
     "is_alert": false
+  },
+  {
+    "timestamp": "2026-12-25T01:39:01.578620",
+    "icao24": "a3ca1a",
+    "callsign": "AAL2853",
+    "latitude": 25.8872,
+    "longitude": -80.9691,
+    "altitude_m": 2918.46,
+    "altitude_ft": 9575,
+    "velocity_ms": 153,
+    "heading": 113.38,
+    "on_ground": false,
+    "status": "CRUISING",
+    "alerts": [],
+    "is_alert": false
   }
 ]
