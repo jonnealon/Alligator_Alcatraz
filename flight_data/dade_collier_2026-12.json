@@ -2252,5 +2252,35 @@
     "status": "CRUISING",
     "alerts": [],
     "is_alert": false
+  },
+  {
+    "timestamp": "2026-12-25T21:29:01.658787",
+    "icao24": "a560f4",
+    "callsign": "AAL609",
+    "latitude": 25.8874,
+    "longitude": -80.7971,
+    "altitude_m": 2217.42,
+    "altitude_ft": 7275,
+    "velocity_ms": 125.1,
+    "heading": 87.88,
+    "on_ground": false,
+    "status": "CRUISING",
+    "alerts": [],
+    "is_alert": false
+  },
+  {
+    "timestamp": "2026-12-25T21:29:01.658824",
+    "icao24": "ac75fa",
+    "callsign": "SWA187",
+    "latitude": 25.8872,
+    "longitude": -80.9528,
+    "altitude_m": 3002.28,
+    "altitude_ft": 9850,
+    "velocity_ms": 140.99,
+    "heading": 88.75,
+    "on_ground": false,
+    "status": "CRUISING",
+    "alerts": [],
+    "is_alert": false
   }
 ]
