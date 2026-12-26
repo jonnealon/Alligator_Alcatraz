@@ -2344,5 +2344,37 @@
       "LOW_ALTITUDE"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-26T19:37:44.040538",
+    "icao24": "a025bc",
+    "callsign": "BPX279",
+    "latitude": 25.8957,
+    "longitude": -80.8432,
+    "altitude_m": 411.48,
+    "altitude_ft": 1350,
+    "velocity_ms": 43.23,
+    "heading": 38.23,
+    "on_ground": false,
+    "status": "LOW_ALTITUDE",
+    "alerts": [
+      "LOW_ALTITUDE"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-26T19:37:44.040575",
+    "icao24": "ac97e4",
+    "callsign": "AAL3105",
+    "latitude": 25.8448,
+    "longitude": -80.8319,
+    "altitude_m": 2263.14,
+    "altitude_ft": 7425,
+    "velocity_ms": 137.19,
+    "heading": 85.91,
+    "on_ground": false,
+    "status": "CRUISING",
+    "alerts": [],
+    "is_alert": false
   }
 ]

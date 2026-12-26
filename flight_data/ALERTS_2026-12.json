@@ -424,5 +424,22 @@
       "LOW_ALTITUDE"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-26T19:37:44.040538",
+    "icao24": "a025bc",
+    "callsign": "BPX279",
+    "latitude": 25.8957,
+    "longitude": -80.8432,
+    "altitude_m": 411.48,
+    "altitude_ft": 1350,
+    "velocity_ms": 43.23,
+    "heading": 38.23,
+    "on_ground": false,
+    "status": "LOW_ALTITUDE",
+    "alerts": [
+      "LOW_ALTITUDE"
+    ],
+    "is_alert": true
   }
 ]
