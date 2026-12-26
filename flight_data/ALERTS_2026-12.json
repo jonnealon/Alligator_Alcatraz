@@ -407,5 +407,22 @@
       "AFTER_HOURS"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-26T15:12:11.381877",
+    "icao24": "aaebe2",
+    "callsign": "N80213",
+    "latitude": 25.8873,
+    "longitude": -80.9631,
+    "altitude_m": null,
+    "altitude_ft": null,
+    "velocity_ms": 65.12,
+    "heading": 260.91,
+    "on_ground": true,
+    "status": "ON_GROUND",
+    "alerts": [
+      "LOW_ALTITUDE"
+    ],
+    "is_alert": true
   }
 ]

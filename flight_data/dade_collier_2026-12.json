@@ -2282,5 +2282,67 @@
     "status": "CRUISING",
     "alerts": [],
     "is_alert": false
+  },
+  {
+    "timestamp": "2026-12-26T15:12:11.381827",
+    "icao24": "a5d28c",
+    "callsign": "UAL1596",
+    "latitude": 25.858,
+    "longitude": -80.6632,
+    "altitude_m": 1836.42,
+    "altitude_ft": 6025,
+    "velocity_ms": 106.85,
+    "heading": 85.31,
+    "on_ground": false,
+    "status": "CRUISING",
+    "alerts": [],
+    "is_alert": false
+  },
+  {
+    "timestamp": "2026-12-26T15:12:11.381864",
+    "icao24": "aa253b",
+    "callsign": "AAL2232",
+    "latitude": 25.8775,
+    "longitude": -80.5982,
+    "altitude_m": 5166.36,
+    "altitude_ft": 16950,
+    "velocity_ms": 196.45,
+    "heading": 232.02,
+    "on_ground": false,
+    "status": "CRUISING",
+    "alerts": [],
+    "is_alert": false
+  },
+  {
+    "timestamp": "2026-12-26T15:12:11.381872",
+    "icao24": "a0b848",
+    "callsign": "UAL371",
+    "latitude": 25.8983,
+    "longitude": -80.9971,
+    "altitude_m": 2880.36,
+    "altitude_ft": 9450,
+    "velocity_ms": 146.18,
+    "heading": 112.77,
+    "on_ground": false,
+    "status": "CRUISING",
+    "alerts": [],
+    "is_alert": false
+  },
+  {
+    "timestamp": "2026-12-26T15:12:11.381877",
+    "icao24": "aaebe2",
+    "callsign": "N80213",
+    "latitude": 25.8873,
+    "longitude": -80.9631,
+    "altitude_m": null,
+    "altitude_ft": null,
+    "velocity_ms": 65.12,
+    "heading": 260.91,
+    "on_ground": true,
+    "status": "ON_GROUND",
+    "alerts": [
+      "LOW_ALTITUDE"
+    ],
+    "is_alert": true
   }
 ]
