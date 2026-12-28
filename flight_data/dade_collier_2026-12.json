@@ -2541,5 +2541,20 @@
     "status": "CRUISING",
     "alerts": [],
     "is_alert": false
+  },
+  {
+    "timestamp": "2026-12-28T01:32:45.520022",
+    "icao24": "a7d2f1",
+    "callsign": "FFT1799",
+    "latitude": 25.8853,
+    "longitude": -81.0353,
+    "altitude_m": 10370.82,
+    "altitude_ft": 34025,
+    "velocity_ms": 196.92,
+    "heading": 293.89,
+    "on_ground": false,
+    "status": "CRUISING",
+    "alerts": [],
+    "is_alert": false
   }
 ]
