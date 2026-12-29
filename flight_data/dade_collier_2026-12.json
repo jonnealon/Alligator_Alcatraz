@@ -2620,5 +2620,50 @@
       "AFTER_HOURS"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-29T12:13:40.888197",
+    "icao24": "adeca5",
+    "callsign": "AAL3266",
+    "latitude": 25.8681,
+    "longitude": -80.9047,
+    "altitude_m": 4838.7,
+    "altitude_ft": 15875,
+    "velocity_ms": 192.62,
+    "heading": 110.81,
+    "on_ground": false,
+    "status": "CRUISING",
+    "alerts": [],
+    "is_alert": false
+  },
+  {
+    "timestamp": "2026-12-29T12:13:40.888233",
+    "icao24": "a5d3ba",
+    "callsign": "AAL2889",
+    "latitude": 25.9465,
+    "longitude": -81.1135,
+    "altitude_m": 5730.24,
+    "altitude_ft": 18800,
+    "velocity_ms": 197.65,
+    "heading": 115.76,
+    "on_ground": false,
+    "status": "CRUISING",
+    "alerts": [],
+    "is_alert": false
+  },
+  {
+    "timestamp": "2026-12-29T12:13:40.888241",
+    "icao24": "a77662",
+    "callsign": "N580EX",
+    "latitude": 25.8137,
+    "longitude": -81.0624,
+    "altitude_m": 1028.7,
+    "altitude_ft": 3375,
+    "velocity_ms": 96.63,
+    "heading": 288.63,
+    "on_ground": false,
+    "status": "CRUISING",
+    "alerts": [],
+    "is_alert": false
   }
 ]
