@@ -2999,5 +2999,20 @@
       "AFTER_HOURS"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-31T12:04:19.240851",
+    "icao24": "a1701b",
+    "callsign": "FDX114",
+    "latitude": 25.9207,
+    "longitude": -81.0537,
+    "altitude_m": 3108.96,
+    "altitude_ft": 10200,
+    "velocity_ms": 170.94,
+    "heading": 116.64,
+    "on_ground": false,
+    "status": "CRUISING",
+    "alerts": [],
+    "is_alert": false
   }
 ]
