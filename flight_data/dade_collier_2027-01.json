@@ -1,0 +1,17 @@
+[
+  {
+    "timestamp": "2027-01-01T01:33:05.485672",
+    "icao24": "adeca5",
+    "callsign": "AAL702",
+    "latitude": 25.9147,
+    "longitude": -80.7068,
+    "altitude_m": 11277.6,
+    "altitude_ft": 37000,
+    "velocity_ms": 270.93,
+    "heading": 106.09,
+    "on_ground": false,
+    "status": "CRUISING",
+    "alerts": [],
+    "is_alert": false
+  }
+]
