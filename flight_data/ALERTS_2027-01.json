@@ -1,0 +1,19 @@
+[
+  {
+    "timestamp": "2027-01-01T09:34:21.027431",
+    "icao24": "a4f1e5",
+    "callsign": "AAL1729",
+    "latitude": 25.8275,
+    "longitude": -80.8137,
+    "altitude_m": 2179.32,
+    "altitude_ft": 7150,
+    "velocity_ms": 146.11,
+    "heading": 113.23,
+    "on_ground": false,
+    "status": "CRUISING",
+    "alerts": [
+      "AFTER_HOURS"
+    ],
+    "is_alert": true
+  }
+]
